@@ -1,6 +1,6 @@
 import Avatar from './Avatar';
 import Card from './Card';
-import Alert from './Alert';
+import Alert from './alert';
 import Button from './Button';
 import Badge from './Badge';
 
